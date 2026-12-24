@@ -1,10 +1,11 @@
 # NEXUS Releases
 
-Public distribution point for the [NEXUS](https://github.com/Enard52/NEXUS) smart home app.
+Download page for [NEXUS](https://github.com/OpenDevs-Society/NEXUS), a smart home app for your own home network.
 
-This repository holds the signed installers and auto-update manifests (`latest.yml`, `latest-linux.yml`) produced by the release workflows.
+- **Easiest way:** download from the website, [nexus-smarthome.pages.dev](https://nexus-smarthome.pages.dev/)
+- All files: [latest release](https://github.com/Enard52/nexus-releases/releases/latest) (Windows, macOS, Linux, Android)
+- Source code and documentation: [OpenDevs-Society/NEXUS](https://github.com/OpenDevs-Society/NEXUS)
 
-- Windows / Linux / Android downloads: see [Releases](https://github.com/Enard52/nexus-releases/releases/latest)
-- Source code, docs and license: [Enard52/NEXUS](https://github.com/Enard52/NEXUS)
+This repository also holds the files the apps use to update themselves.
 
 License: [Apache-2.0](LICENSE).
