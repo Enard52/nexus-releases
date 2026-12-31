@@ -1,6 +1,6 @@
 # NEXUS Releases
 
-[Choose your platform](https://nexus-smarthome.pages.dev/#downloads) · [Latest release and SHA-256 files](https://github.com/Enard52/nexus-releases/releases/latest) · [Source code and documentation](https://github.com/OpenDevs-Society/NEXUS)
+[Choose your platform](https://nexus-smarthome.pages.dev/#downloads) · [Latest release](https://github.com/Enard52/nexus-releases/releases/latest) · [Source code and documentation](https://github.com/OpenDevs-Society/NEXUS)
 
 | Platform | Download |
 | --- | --- |
@@ -12,6 +12,8 @@
 | iOS | [Download IPA](https://github.com/Enard52/nexus-releases/releases/latest/download/NEXUS-ios-unsigned.ipa) · Sign the IPA before installing. [Installation guide](https://github.com/OpenDevs-Society/NEXUS/blob/main/docs/IOS-BUILD.md) |
 
 The standalone Windows and macOS installers are unsigned. The iOS IPA must be signed with your Apple Account before installation.
+
+[Checking file integrity with SHA-256](https://github.com/OpenDevs-Society/NEXUS/blob/main/docs/VERIFY-DOWNLOAD.md) is optional. You can download and install NEXUS without this step.
 
 This repository also hosts automatic update files for NEXUS.
 
